@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Valentine 💖</title>
+
+<style>
+body{
+margin:0;
+padding:0;
+font-family:'Arial',sans-serif;
+background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+color:white;
+text-align:center;
+overflow:hidden;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+}
+
+/* floating hearts */
+.heart{
+position:absolute;
+color:#ff4da6;
+font-size:20px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(100vh);opacity:1;}
+100%{transform:translateY(-10vh);opacity:0;}
+}
+
+h1{
+font-size:28px;
+animation:fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+button{
+padding:12px 25px;
+font-size:18px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+margin:10px;
+transition:0.3s;
+}
+
+#yes{
+background:#ff4da6;
+color:white;
+}
+
+#no{
+background:white;
+color:#ff4da6;
+}
+
+#message{
+display:none;
+max-width:90%;
+line-height:1.8;
+font-size:18px;
+animation:fadeIn 2s ease-in-out;
+overflow-y:auto;
+max-height:80vh;
+}
+</style>
+</head>
+
+<body>
+
+<audio id="music" src="love.mp3.m4a" loop></audio>
+<audio id="voice" src="voice.mp3.m4a"></audio>
+
+<h1 id="question">Will You Be My Forever? 💖</h1>
+
+<div id="buttons">
+<button id="yes">YES 💕</button>
+<button id="no">NO 😢</button>
+</div>
+
+<div id="message">
+<h2>Happy Valentine’s Day My Love 💖✨</h2>
+<p>
+
+𝙈𝙔 𝙅𝘼𝘼𝙉 𝘼𝙇𝙄𝙎𝙃𝘼 𝙈𝙔 𝘽𝙀𝙂𝙐𝙈 𝙈𝙔 𝘽𝙀𝘼𝙐𝙏𝙄𝙁𝙐𝙇 𝙒𝙄𝙁𝙀 𝙈𝙔 𝘼𝙉𝙂𝙍𝙔 𝘽𝙄𝙍𝘿 𝙈𝙔 𝘽𝘼𝘽𝙔 𝙀𝙇𝙀𝙋𝙃𝘼𝙉𝙏 𝙈𝙔 𝙇𝙄𝙁𝙀 𝙈𝙔 𝙒𝙃𝙊𝙇𝙀 𝙐𝙉𝙄𝙑𝙀𝙍𝙎𝙀 🪐♥️✨  
+
+𝙃𝘼𝙋𝙋𝙔 𝙑𝘼𝙇𝙀𝙉𝙏𝙄𝙉𝙀𝙎 𝘿𝘼𝙔 𝙈𝙔 𝙇𝙊𝙑𝙀 𝘼𝙇𝙄𝙎𝙃𝘼 ♥️✨  
+
+𝙏𝙊𝘿𝘼𝙔 𝙊𝙉 𝙏𝙃𝙄𝙎 𝙑𝘼𝙇𝙀𝙉𝙏𝙄𝙉𝙀𝙎 𝘿𝘼𝙔 𝙄 𝙅𝙐𝙎𝙏 𝙒𝘼𝙉𝙏 𝙏𝙊 𝙏𝙀𝙇𝙇 𝙔𝙊𝙐 𝙃𝙊𝙒 𝙈𝙐𝘾𝙃 𝙄 𝙇𝙊𝙑𝙀 𝙔𝙊𝙐 🫀🥹  
+𝙔𝙊𝙐 𝘼𝙍𝙀 𝙉𝙊𝙏 𝙅𝙐𝙎𝙏 𝙈𝙔 𝙇𝙊𝙑𝙀… 𝙔𝙊𝙐 𝘼𝙍𝙀 𝙈𝙔 𝙋𝙀𝘼𝘾𝙀 🫂 𝙈𝙔 𝘾𝙊𝙈𝙁𝙊𝙍𝙏 🥹 𝙈𝙔 𝙃𝘼𝙋𝙋𝙄𝙉𝙀𝙎𝙎 𝙈𝙔 𝙁𝙊𝙍𝙀𝙑𝙀𝙍 ♥️✨  
+
+𝙎𝙄𝙉𝘾𝙀 𝙔𝙊𝙐 𝘾𝘼𝙈𝙀 𝙄𝙉𝙏𝙊 𝙈𝙔 𝙇𝙄𝙁𝙀 𝘼𝙇𝙄𝙎𝙃𝘼, 𝙈𝙔 𝙒𝙊𝙍𝙇𝘿 𝘽𝙀𝘾𝘼𝙈𝙀 𝘽𝙀𝘼𝙐𝙏𝙄𝙁𝙐𝙇 🪐✨  
+𝙀𝙑𝙀𝙍𝙔 𝙃𝙀𝘼𝙍𝙏𝘽𝙀𝘼𝙏 𝘽𝙀𝘼𝙏𝙎 𝙁𝙊𝙍 𝙔𝙊𝙐 🫀🥹  
+𝙀𝙑𝙀𝙍𝙔 𝙎𝙈𝙄𝙇𝙀 𝙄𝙎 𝘽𝙀𝘾𝘼𝙐𝙎𝙀 𝙊𝙁 𝙔𝙊𝙐 ♥️  
+𝙀𝙑𝙀𝙍𝙔 𝘿𝙍𝙀𝘼𝙈 𝙄 𝙎𝙀𝙀 𝙄𝙉𝘾𝙇𝙐𝘿𝙀𝙎 𝙔𝙊𝙐 ✨  
+
+𝙈𝙔 𝘽𝙀𝙂𝙐𝙈 𝘼𝙇𝙄𝙎𝙃𝘼, 𝙔𝙊𝙐 𝘼𝙍𝙀 𝙈𝙔 𝙎𝘼𝙁𝙀 𝙋𝙇𝘼𝘾𝙀 🫂  
+𝙄 𝙋𝙍𝙊𝙈𝙄𝙎𝙀 𝙏𝙊 𝙇𝙊𝙑𝙀 𝙔𝙊𝙐 𝙈𝙊𝙍𝙀 𝘼𝙉𝘿 𝙈𝙊𝙍𝙀 𝙀𝙑𝙀𝙍𝙔 𝘿𝘼𝙔 🫀♥️  
+𝙄 𝙋𝙍𝙊𝙈𝙄𝙎𝙀 𝙏𝙊 𝙎𝙏𝘼𝙉𝘿 𝘽𝙔 𝙔𝙊𝙐 𝙁𝙊𝙍𝙀𝙑𝙀𝙍 🪐  
+𝙄 𝙋𝙍𝙊𝙈𝙄𝙎𝙀 𝙏𝙊 𝙃𝙊𝙇𝘿 𝙔𝙊𝙐 𝘾𝙇𝙊𝙎𝙀 𝘼𝙉𝘿 𝙉𝙀𝙑𝙀𝙍 𝙇𝙀𝙏 𝙔𝙊𝙐 𝙁𝙀𝙀𝙇 𝘼𝙇𝙊𝙉𝙀 🫂🥹  
+
+𝙃𝘼𝙋𝙋𝙔 𝙑𝘼𝙇𝙀𝙉𝙏𝙄𝙉𝙀𝙎 𝘿𝘼𝙔 𝙈𝙔 𝙁𝙊𝙍𝙀𝙑𝙀𝙍 𝘼𝙇𝙄𝙎𝙃𝘼 🪐♥️🫀🥹💋✨
+
+</p>
+</div>
+
+<script>
+
+let yes=document.getElementById("yes");
+let no=document.getElementById("no");
+let message=document.getElementById("message");
+let music=document.getElementById("music");
+let voice=document.getElementById("voice");
+
+let size=18;
+
+no.onclick=function(){
+size+=6;
+yes.style.fontSize=size+"px";
+no.style.transform="scale(0.7)";
+}
+
+yes.onclick=function(){
+music.play();
+voice.play();
+document.getElementById("question").style.display="none";
+document.getElementById("buttons").style.display="none";
+message.style.display="block";
+}
+
+/* floating hearts */
+setInterval(()=>{
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="💖";
+h.style.left=Math.random()*window.innerWidth+"px";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),6000);
+},500);
+
+</script>
+
+</body>
+</html>
